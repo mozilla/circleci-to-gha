@@ -21,7 +21,7 @@ Mozilla is migrating CI pipelines from CircleCI to GitHub Actions. When helping 
 - Each repository needs explicit permission added to **dataservices-infra**
   - Repository: https://github.com/mozilla/dataservices-infra
   - File: `data-artifacts/tf/prod/locals.tf`
-- Use `mozilla-it/deploy-actions/docker-push@v4.3.2` for pushing images
+- Use `mozilla/deploy-actions/docker-push@v4.3.2` for pushing images
 - Authentication uses OIDC with Workload Identity Federation
 
 ### Docker Build and Push Pattern
@@ -41,7 +41,7 @@ jobs:
         run: docker build . -t us-docker.pkg.dev/moz-fx-data-artifacts-prod/<repo_name>/<image_name>:latest
 
       - name: Push Docker image to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+        uses: mozilla/deploy-actions/docker-push@v4.3.2
         with:
           project_id: moz-fx-data-artifacts-prod
           image_tags: us-docker.pkg.dev/moz-fx-data-artifacts-prod/<repo_name>/<image_name>:latest
@@ -399,7 +399,7 @@ permissions:
 - `actions/checkout@v4`
 - `actions/setup-python@v5`
 - `google-github-actions/auth@v2`
-- `mozilla-it/deploy-actions/*@v4.3.2`
+- `mozilla/deploy-actions/*@v4.3.2`
 
 ---
 
@@ -541,7 +541,7 @@ jobs:
       - name: Build the Docker image
         run: docker build . -t us-docker.pkg.dev/moz-fx-data-artifacts-prod/firefox-public-data-report-etl/firefox-public-data-report-etl:latest
       - name: Push Docker image to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+        uses: mozilla/deploy-actions/docker-push@v4.3.2
         with:
           project_id: moz-fx-data-artifacts-prod
           image_tags: us-docker.pkg.dev/moz-fx-data-artifacts-prod/firefox-public-data-report-etl/firefox-public-data-report-etl:latest

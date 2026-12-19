@@ -342,7 +342,7 @@ For workflows that push or deploy, verify protection:
 # Check that dangerous operations only run on main
 - name: Push Docker image
   if: github.ref == 'refs/heads/main'  # Should NOT run on PR
-  uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+  uses: mozilla/deploy-actions/docker-push@v4.3.2
 ```
 
 #### G. Enable Debug Logging

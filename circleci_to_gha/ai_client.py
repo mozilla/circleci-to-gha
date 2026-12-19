@@ -134,7 +134,7 @@ IMPORTANT INSTRUCTIONS:
 2. Follow the exact patterns shown in the examples above
 3. Use OIDC authentication (never API tokens or credentials)
 4. For PyPI publishing: NEVER use twine - only use pypa/gh-action-pypi-publish@release/v1
-5. For Docker: Use mozilla-it/deploy-actions/docker-push@v4.3.2
+5. For Docker: Use mozilla/deploy-actions/docker-push@v4.3.2
 6. For ID tokens: Use token_format: 'id_token' and export GOOGLE_GHA_ID_TOKEN
 7. Preserve all job dependencies and workflow logic from CircleCI
 8. Use consistent naming: match CircleCI job names where possible
@@ -279,7 +279,7 @@ IMPORTANT INSTRUCTIONS:
 2. Follow the exact patterns shown in the examples above
 3. Use OIDC authentication (never API tokens or credentials)
 4. For PyPI publishing: NEVER use twine - only use pypa/gh-action-pypi-publish@release/v1
-5. For Docker: Use mozilla-it/deploy-actions/docker-push@v4.3.2
+5. For Docker: Use mozilla/deploy-actions/docker-push@v4.3.2
 6. For ID tokens: Use token_format: 'id_token' and export GOOGLE_GHA_ID_TOKEN
 7. Preserve all job dependencies and workflow logic from CircleCI
 8. Use consistent naming: match CircleCI job names where possible

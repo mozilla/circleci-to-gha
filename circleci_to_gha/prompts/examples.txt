@@ -56,7 +56,7 @@ jobs:
       - name: Build Docker image
         run: docker build . -t us-docker.pkg.dev/moz-fx-data-artifacts-prod/my-repo/my-app:latest
       - name: Push to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+        uses: mozilla/deploy-actions/docker-push@v4.3.2
         with:
           project_id: moz-fx-data-artifacts-prod
           image_tags: us-docker.pkg.dev/moz-fx-data-artifacts-prod/my-repo/my-app:latest
@@ -307,7 +307,7 @@ jobs:
       - name: Build Docker image
         run: docker build . -t jetstream:latest
       - name: Push Docker image to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v3
+        uses: mozilla/deploy-actions/docker-push@v3
         with:
           project_id: moz-fx-data-experiments
           local_image: jetstream
@@ -398,7 +398,7 @@ jobs:
       - name: Build the Docker image
         run: docker build . -t us-docker.pkg.dev/moz-fx-data-artifacts-prod/firefox-public-data-report-etl/firefox-public-data-report-etl:latest
       - name: Push Docker image to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+        uses: mozilla/deploy-actions/docker-push@v4.3.2
         with:
           project_id: moz-fx-data-artifacts-prod
           image_tags: us-docker.pkg.dev/moz-fx-data-artifacts-prod/firefox-public-data-report-etl/firefox-public-data-report-etl:latest
@@ -2593,7 +2593,7 @@ jobs:
           docker build . -t us-docker.pkg.dev/moz-fx-data-artifacts-prod/lookml-generator/lookml-generator:latest
         # yamllint enable
       - name: Push Docker image latest to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+        uses: mozilla/deploy-actions/docker-push@v4.3.2
         with:
           project_id: moz-fx-data-artifacts-prod
           image_tags: us-docker.pkg.dev/moz-fx-data-artifacts-prod/lookml-generator/lookml-generator:latest
@@ -2605,7 +2605,7 @@ jobs:
           docker build . -t us-docker.pkg.dev/moz-fx-data-artifacts-prod/lookml-generator/lookml-generator:${{ github.sha }}
         # yamllint enable
       - name: Push Docker image tagged to GAR
-        uses: mozilla-it/deploy-actions/docker-push@v4.3.2
+        uses: mozilla/deploy-actions/docker-push@v4.3.2
         with:
           project_id: moz-fx-data-artifacts-prod
           image_tags: us-docker.pkg.dev/moz-fx-data-artifacts-prod/lookml-generator/lookml-generator:${{ github.sha }}
